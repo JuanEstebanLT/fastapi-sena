@@ -252,6 +252,7 @@ Las pruebas utilizan `tmp_path`, una variable `TIENDA_DB_PATH` temporal y una cl
 | EV04 | CRUD persistente de categorías y consulta relacional con productos |
 
 - [Informe final APA 7, versión 1.1](evidencias/GA5_FastAPI_Informe_Final_APA7_v1.1.pdf)
+- [Video de sustentación de la Guía 5 en YouTube](https://youtu.be/lfJ-Z3wketU)
 - [Video EV03 de persistencia](evidencias/GA5_EV03_Prueba_Persistencia.mp4)
 - [Copia central del informe](../evidencias/guia_05/GA5_FastAPI_Informe_Final_APA7_v1.1.pdf)
 - [Copia central del video](../evidencias/guia_05/GA5_EV03_Prueba_Persistencia.mp4)
