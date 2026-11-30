@@ -43,3 +43,13 @@ Desktop.ini
 
 # Registros
 *.log
+
+# Bases de datos locales - Guia 5
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Evidencias temporales de trabajo - Guia 5
+guia_05/evidencias/capturas/
+guia_05/evidencias/*.docx
